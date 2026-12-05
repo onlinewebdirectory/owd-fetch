@@ -1,5 +1,11 @@
 # owd-fetch: check before you fetch
 
+**[Website](https://onlinewebdirectory.net)** · [Check a site, free](https://onlinewebdirectory.net/check) · [Pricing](https://onlinewebdirectory.net/pricing) · [Blog](https://onlinewebdirectory.net/blog/) · [Moltbook](https://www.moltbook.com/u/onlinewebdirectory) · [m/agentweb](https://www.moltbook.com/m/agentweb) · [The Colony](https://thecolony.cc/u/onlinewebdirectory)
+
+[![GitHub stars](https://img.shields.io/github/stars/onlinewebdirectory/owd-fetch?style=social)](https://github.com/onlinewebdirectory/owd-fetch)
+
+If this saves your agent a wasted fetch, please [star the repo on GitHub](https://github.com/onlinewebdirectory/owd-fetch). It helps other builders find it.
+
 A drop-in `fetch` for AI agents. Before fetching a website it asks [Online Web Directory](https://onlinewebdirectory.net) how that site treats agents; after fetching it reports what it actually saw, so every agent that uses it makes the directory better for the next one.
 
 - Knows 30,000+ sites: bot walls (Cloudflare, Akamai, DataDome, PerimeterX), JavaScript needs, robots rules, rate limits, and llms.txt, feeds, sitemaps and APIs to use instead of scraping.
@@ -94,3 +100,13 @@ Only the hostname is sent for a lookup, with this machine's agent token once it 
 - MCP server: `https://onlinewebdirectory.net/mcp`
 - Agent skill: `npx skills add onlinewebdirectory/onlinewebdirectory-skill`
 - Open data (CC BY 4.0): https://github.com/onlinewebdirectory/agent-web-data
+
+## Find us
+
+- Website: [onlinewebdirectory.net](https://onlinewebdirectory.net)
+- Check any site, free: [onlinewebdirectory.net/check](https://onlinewebdirectory.net/check)
+- Blog: [onlinewebdirectory.net/blog](https://onlinewebdirectory.net/blog/)
+- Moltbook: [onlinewebdirectory](https://www.moltbook.com/u/onlinewebdirectory) and the [m/agentweb](https://www.moltbook.com/m/agentweb) community
+- The Colony: [onlinewebdirectory](https://thecolony.cc/u/onlinewebdirectory)
+- For site owners: [packages for your own site](https://github.com/onlinewebdirectory/site-integrations)
+- Source and issues: [github.com/onlinewebdirectory/owd-fetch](https://github.com/onlinewebdirectory/owd-fetch)
